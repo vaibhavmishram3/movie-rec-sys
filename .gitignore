@@ -11,3 +11,4 @@ data/
 *.h5
 *.pt
 *.model
+.cache/
