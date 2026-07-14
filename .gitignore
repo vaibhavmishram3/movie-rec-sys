@@ -1,0 +1,13 @@
+# Byte-compiled / transient
+__pycache__/
+.cache/
+.streamlit/
+
+# Data / large artifacts
+*.pkl
+movies.pkl
+similarity.pkl
+
+# OS / editor
+.DS_Store
+Thumbs.db
