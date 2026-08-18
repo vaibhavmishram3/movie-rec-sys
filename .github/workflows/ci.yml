@@ -20,6 +20,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
       - name: Precompute model pickles
+        if: ${{ hashFiles('data/tmdb_5000_movies.csv', 'data/tmdb_5000_credits.csv') != '' }}
         run: |
           python precompute.py
       - name: Run tests
